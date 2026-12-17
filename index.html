@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TimeMate - Personal Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h2>⏰ TimeMate</h2>
+    <button id="themeBtn">🌙</button>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h1 id="greeting">Good Morning!</h1>
+      <p id="todayDate"></p>
+      <p>Plan your day. Achieve your goals.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3 id="totalTasks">0</h3>
+        <p>Total Tasks</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="completedTasks">0</h3>
+        <p>Completed</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="pendingTasks">0</h3>
+        <p>Pending</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="progress">0%</h3>
+        <p>Progress</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📝 To-Do List</h2>
+
+      <form id="taskForm" class="task-form">
+        <input id="taskInput"
+          type="text"
+          placeholder="Enter your task..."
+          required>
+
+        <input id="taskTime" type="time">
+
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul id="taskList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>📅 Daily Planner</h2>
+
+      <form id="planForm" class="task-form">
+        <input id="planTitle"
+          type="text"
+          placeholder="Activity name"
+          required>
+        <input id="planTime" type="time" required>
+        <button type="submit">Add Plan</button>
+      </form>
+
+      <div id="planList"></div>
+    </section>
+
+    <section class="card">
+      <h2>📆 Weekly Planner</h2>
+      <input type="date" id="weekDate">
+      <form id="weeklyForm" class="task-form">
+        <select id="weekDay">
+          <option>Monday</option>
+          <option>Tuesday</option>
+          <option>Wednesday</option>
+          <option>Thursday</option>
+          <option>Friday</option>
+          <option>Saturday</option>
+          <option>Sunday</option>
+        </select>
+        <input id="weekTask" placeholder="Weekly goal" required>
+        <button type="submit">Add</button>
+      </form>
+      <div id="weeklyList"></div>
+    </section>
+
+    <section class="card timer-card">
+      <h2>⏱️ Study Timer</h2>
+      <div id="timer">25:00</div>
+      <div class="timer-controls">
+        <button id="startTimer">Start</button>
+        <button id="pauseTimer">Pause</button>
+        <button id="resetTimer">Reset</button>
+      </div>
+      <p>Focus on your work!</p>
+    </section>
+
+    <section class="card">
+      <h2>🔔 Reminders</h2>
+      <form id="reminderForm" class="task-form">
+        <input id="reminderText"
+          placeholder="Reminder message" required>
+        <input id="reminderTime" type="datetime-local" required>
+        <button type="submit">Set Reminder</button>
+      </form>
+      <div id="reminderList"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for Personal Productivity | TimeMate</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
